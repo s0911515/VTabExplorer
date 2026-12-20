@@ -192,7 +192,7 @@ VTabExplorer.exe "D:\work"
 | Ctrl+T / Ctrl+W | タブを複製（今のフォルダを新しいタブで開く）／閉じる |
 | Ctrl+Shift+W | 今のタブ以外を閉じる（ピン留めしたタブは残す） |
 | Ctrl+Tab | 次のタブへ |
-| Alt+← / Alt+→ / Alt+↑、BackSpace | 戻る／進む／上のフォルダへ |
+| BackSpace / Alt+→ / Alt+←、Alt+↑ | 戻る／進む／上のフォルダへ |
 | Ctrl+L | アドレスバーへ移動 |
 | Ctrl+P | クイックジャンプ |
 | Ctrl+F / F3 | フォルダ内の検索 |
